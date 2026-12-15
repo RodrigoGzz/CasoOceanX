@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { exigirSeccion } from "@/lib/auth/sesion";
 import { createClient } from "@/lib/supabase/server";
-import { hoyMonterrey, pesos } from "@/lib/fecha";
+import { elegirMes, hoyMonterrey, pesos } from "@/lib/fecha";
 import { resumirMes } from "@/lib/resumen";
 
 export default async function InicioPage({ searchParams }: PageProps<"/inicio">) {
@@ -15,14 +15,7 @@ export default async function InicioPage({ searchParams }: PageProps<"/inicio">)
   if (error) throw new Error("No se pudieron cargar las ventas.");
 
   const meses = [...new Set(ventas.map((v) => v.fecha.slice(0, 7)))];
-  const pedido = (await searchParams).mes;
-  // Mes pedido en la URL; si no, el actual; si no tiene ventas, el último con ventas
-  const mes =
-    typeof pedido === "string" && meses.includes(pedido)
-      ? pedido
-      : meses.includes(hoy.slice(0, 7))
-        ? hoy.slice(0, 7)
-        : (meses.at(-1) ?? hoy.slice(0, 7));
+  const mes = elegirMes(meses, (await searchParams).mes, hoy);
 
   const [anio, m] = mes.split("-").map(Number);
   const inicioSiguiente = new Date(Date.UTC(anio, m, 1)).toISOString().slice(0, 10);

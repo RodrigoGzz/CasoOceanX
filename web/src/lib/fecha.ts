@@ -10,6 +10,14 @@ export function sumarDias(fecha: string, dias: number): string {
   return d.toISOString().slice(0, 10);
 }
 
+/** Mes a mostrar (YYYY-MM): el pedido en la URL; si no, el actual; si no tiene datos, el último con datos. */
+export function elegirMes(meses: string[], pedido: unknown, hoy: string): string {
+  const actual = hoy.slice(0, 7);
+  if (typeof pedido === "string" && meses.includes(pedido)) return pedido;
+  if (meses.includes(actual)) return actual;
+  return meses.at(-1) ?? actual;
+}
+
 const formatoPesos = new Intl.NumberFormat("es-MX", { style: "currency", currency: "MXN" });
 
 export function pesos(monto: number | string | null): string {
