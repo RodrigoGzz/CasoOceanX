@@ -27,7 +27,7 @@ export function Encabezado({ usuario }: { usuario: UsuarioActual }) {
             {usuario.nombre} · {NOMBRE_ROL[usuario.rol]}
           </span>
           <form action={cerrarSesion}>
-            <button className="rounded-md border border-stone-300 px-3 py-1.5 text-stone-700 hover:bg-stone-100">
+            <button className="rounded-md px-3 py-1.5 text-stone-700 hover:bg-stone-100">
               Salir
             </button>
           </form>

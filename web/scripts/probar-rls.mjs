@@ -38,6 +38,9 @@ const ESPERADO = {
   clientes_mayoristas:      { duena: "todo", mostrador: 0, produccion: 0, anon: 0 },
   entregas_credito:         { duena: "todo", mostrador: 0, produccion: 0, anon: 0 },
   pagos_credito:            { duena: "todo", mostrador: 0, produccion: 0, anon: 0 },
+  // Vistas (003): deben respetar RLS igual que las tablas
+  entregas_con_saldo:       { duena: "todo", mostrador: 0, produccion: 0, anon: 0 },
+  saldos_clientes:          { duena: "todo", mostrador: 0, produccion: 0, anon: 0 },
 };
 const TABLAS = Object.keys(ESPERADO);
 

@@ -16,7 +16,7 @@ export function FormularioLogin() {
           autoComplete="email"
           required
           defaultValue={estado?.email}
-          className="rounded-md border border-stone-300 px-3 py-2 text-base font-normal focus:border-amber-700 focus:outline-none"
+          className="rounded-md border border-stone-300 px-3 py-2 text-base font-normal focus:border-amber-700"
         />
       </label>
 
@@ -27,7 +27,7 @@ export function FormularioLogin() {
           type="password"
           autoComplete="current-password"
           required
-          className="rounded-md border border-stone-300 px-3 py-2 text-base font-normal focus:border-amber-700 focus:outline-none"
+          className="rounded-md border border-stone-300 px-3 py-2 text-base font-normal focus:border-amber-700"
         />
       </label>
 

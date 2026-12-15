@@ -15,7 +15,7 @@ export default async function LoginPage() {
   const sinRol = await haySesion();
 
   return (
-    <main className="flex flex-1 items-center justify-center bg-stone-100 px-4">
+    <main className="flex flex-1 items-center justify-center px-4">
       <div className="w-full max-w-sm rounded-xl bg-white p-8 shadow-sm">
         <h1 className="text-2xl font-semibold text-stone-900">La Espiga Dorada</h1>
         <p className="mb-6 text-sm text-stone-500">Entra con tu correo y contraseña</p>
