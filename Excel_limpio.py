@@ -544,7 +544,7 @@ def main():
     insumos = limpiar_insumos(wb["Insumos"], date(2026, 9, 28))
 
     print(f"Escribiendo CSVs en {salida}")
-    escribir_csv(salida, "01_usuarios.csv", ["Nombre", "Email", "password", "Rol"], USUARIOS)
+    escribir_csv(salida, "01_usuarios.csv", ["Nombre", "Email", "Rol"], USUARIOS)
     escribir_csv(salida, "02_productos.csv",
                  ["Nombre", "categoria", "precio_uni", "costo_uni", "activo"], productos)
     escribir_csv(salida, "03_clientes_mayoristas.csv",
