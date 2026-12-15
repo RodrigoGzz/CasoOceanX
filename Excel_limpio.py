@@ -163,6 +163,8 @@ USUARIOS = [
     {"Nombre": "Carmen Rodríguez", "Email": "carmen@example.com", "Rol": "duena"},
     {"Nombre": "Lupita", "Email": "lupita@example.com", "Rol": "mostrador"},
     {"Nombre": "Karla", "Email": "karla@example.com", "Rol": "mostrador"},
+    # Producción: ve los encargos de mañana y captura el conteo de insumos
+    {"Nombre": "Toño", "Email": "tono@example.com", "Rol": "produccion"},
 ]
 ID_USUARIO_ENCARGOS = 2  # la hoja dice "los que llegan por whats los apunta Lupita"
 
