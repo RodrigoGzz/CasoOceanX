@@ -548,13 +548,13 @@ def main():
     escribir_csv(salida, "02_productos.csv",
                  ["Nombre", "categoria", "precio_uni", "costo_uni", "activo"], productos)
     escribir_csv(salida, "03_clientes_mayoristas.csv",
-                 ["nombre", "alias", "frecuencia_cobro_dias", "saldo"], clientes)
+                 ["nombre", "alias", "frecuencia_cobro_dias"], clientes)  # saldo: vista saldos_clientes
     escribir_csv(salida, "04_insumos.csv",
                  ["nombre", "unidad", "cantidad_aprox", "minimo_pedir", "proveedor", "fecha_revision"], insumos)
     escribir_csv(salida, "05_compras.csv", ["fecha", "lugar", "total", "detalle", "Factura"], compras)
     escribir_csv(salida, "06_ventas.csv", ["fecha", "usuario_id", "total", "notas"], ventas)
     escribir_csv(salida, "07_detalle_ventas_mostrador.csv",
-                 ["venta_id", "producto_id", "cantidad", "precio_uni", "subtotal"], detalle)
+                 ["venta_id", "producto_id", "cantidad", "precio_uni"], detalle)  # subtotal: columna generada
     escribir_csv(salida, "08_encargos.csv",
                  ["usuario_id", "nombre_cliente", "telefono", "fecha_pedido", "fecha_entrega",
                   "descripcion", "anticipo", "total", "estado_pago"], encargos)
